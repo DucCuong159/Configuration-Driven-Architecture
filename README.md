@@ -105,6 +105,9 @@ See [docs/ADDING_ASSETS.md](docs/ADDING_ASSETS.md) for the full guide. Summary:
 
 ## Documentation
 
+<img width="133" height="481" alt="image" src="https://github.com/user-attachments/assets/0986a84f-f343-4e76-91f6-16431c0a5311" />
+
+
 ### Usage & Setup
 - [Architecture](docs/ARCHITECTURE.md) — System design and data flow
 - [Setup Guide](docs/SETUP.md) — Detailed development setup
